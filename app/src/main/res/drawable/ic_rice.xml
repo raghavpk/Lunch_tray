@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Bowl -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M2,12c0,4.4 3.6,8 8,8h4c4.4,0 8,-3.6 8,-8H2z" />
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M2,12h20v1H2z" />
+    <!-- Rice Pile -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,6c-4,0 -6,3 -6,6h12c0,-3 -2,-6 -6,-6z" />
+    <!-- Individual Grains Texture -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M10,8h1.2v0.8h-1.2z M13,8.5h1.2v0.8h-1.2z M11,10h1.2v0.8h-1.2z M14,10.5h1.2v0.8h-1.2z M8.5,10.5h1.2v0.8h-1.2z M11.5,11.5h1.2v0.8h-1.2z" />
+    <!-- Coconut Flakes -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M10,7.5l1,0.5l-0.5,1z M14,9l-1,0.5l1,1z M12,9.5l0.8,0.8l-1.2,0.2z" />
+    <!-- Lime Wedge -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M19,9l2,3l-3,2c-0.5,-2 0,-4 1,-5z" />
+    <path
+        android:fillColor="#8BC34A"
+        android:pathData="M19.5,10l1,1.5l-1.5,1c-0.2,-1 0,-2 0.5,-2.5z" />
+</vector>

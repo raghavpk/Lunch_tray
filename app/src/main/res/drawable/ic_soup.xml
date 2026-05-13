@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Bowl -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M2,12c0,4.4 3.6,8 8,8h4c4.4,0 8,-3.6 8,-8H2z" />
+    <path
+        android:fillColor="#F57C00"
+        android:pathData="M2,12h20v1H2z" />
+    <!-- Soup Surface -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M4,12c0,1 2.7,2 8,2s8,-1 8,-2H4z" />
+    <!-- Texture/Swirls -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:pathData="M7,12.5c2,0.5 4,0.5 6,0"
+        android:strokeWidth="0.3"
+        android:strokeColor="#FFE0B2" />
+    <!-- Chili Oil Drops -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M12,12.5a0.5,0.5 0 1,1 1,0a0.5,0.5 0 1,1 -1,0M15,12a0.4,0.4 0 1,1 0.8,0a0.4,0.4 0 1,1 -0.8,0M10,13a0.4,0.4 0 1,1 0.8,0a0.4,0.4 0 1,1 -0.8,0" />
+    <!-- Steam -->
+    <path
+        android:strokeColor="#EEEEEE"
+        android:strokeWidth="0.8"
+        android:pathData="M10,8c0,-1.5 1,-2 1,-3s-1,-1.5 -1,-3M14,8c0,-1.5 1,-2 1,-3s-1,-1.5 -1,-3" />
+</vector>

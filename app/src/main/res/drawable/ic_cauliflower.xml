@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Leaves -->
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M12,22c-4,0 -7,-3 -7,-7c0-2,1-4 2.5-5.5C6.5,8,6,6.5,6,5c0-2.5,2-4.5,4.5-4.5s4.5,2,4.5,4.5c0,1.5-0.5,3-1.5,4.5c1.5,1.5,2.5,3.5,2.5,5.5C19,19,16,22,12,22z" />
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M7.5,15c-1,0 -2.5,-1.5 -2.5,-4s2,-5 4.5,-5c1,0 2,0.5 3,1.5" />
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M16.5,15c1,0 2.5,-1.5 2.5,-4s-2,-5 -4.5,-5c-1,0 -2,0.5 -3,1.5" />
+    <!-- Cauliflower Head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,18c-3,0-5.5-2.5-5.5-5.5c0-1,0.4-2.5,1.2-3.5C6.7,8,6,6.5,6,5c0-3.3,2.7-6,6-6s6,2.7,6,6c0,1.5-0.7,3-1.7,4c0.8,1,1.2,2.5,1.2,3.5C17.5,15.5,15,18,12,18z" />
+    <!-- Texture/Florets -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M10,14a1.5,1.5 0 1,0 3,0a1.5,1.5 0 1,0 -3,0M8,11a1.2,1.2 0 1,0 2.4,0a1.2,1.2 0 1,0 -2.4,0M12,11a1.2,1.2 0 1,0 2.4,0a1.2,1.2 0 1,0 -2.4,0M10,8a1.2,1.2 0 1,0 2.4,0a1.2,1.2 0 1,0 -2.4,0M14,13.5a1.2,1.2 0 1,0 2.4,0a1.2,1.2 0 1,0 -2.4,0" />
+    <!-- Roasted highlights -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:pathData="M12,4a2,2 0 1,0 4,0a2,2 0 1,0 -4,0M9,7a1.5,1.5 0 1,0 3,0a1.5,1.5 0 1,0 -3,0" />
+</vector>

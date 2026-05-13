@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Strawberry Body -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M12,21.5c-3.5,0 -7,-4 -7,-9c0,-3.5 3,-6.5 7,-6.5s7,3 7,6.5C19,17.5 15.5,21.5 12,21.5z" />
+    <!-- Strawberry Seeds -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M10,10h1v1h-1z M13,10h1v1h-1z M11,13h1v1h-1z M14,13h1v1h-1z M9,13h1v1h-1z M12,16h1v1h-1z M10,16h1v1h-1z" />
+    <!-- Strawberry Leaves -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M12,6c1,-2 3,-3 5,-2c-1,1 -1,3 -2,4c-1,0 -2,0 -3,-2z M12,6c-1,-2 -3,-3 -5,-2c1,1 1,3 2,4c1,0 2,0 3,-2z M12,6v-3"
+        android:strokeWidth="1"
+        android:strokeColor="#388E3C" />
+
+    <!-- Blueberry 1 -->
+    <path
+        android:fillColor="#303F9F"
+        android:pathData="M18,17a3,3 0 1,1 0,6a3,3 0 1,1 0,-6" />
+    <path
+        android:fillColor="#5C6BC0"
+        android:pathData="M18.5,18.5a1,1 0 1,1 0,2a1,1 0 1,1 0,-2" />
+
+    <!-- Blueberry 2 -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M6,17a2.5,2.5 0 1,1 0,5a2.5,2.5 0 1,1 0,-5" />
+
+    <!-- Raspberry -->
+    <path
+        android:fillColor="#880E4F"
+        android:pathData="M12,18a2.5,2.5 0 1,1 0,5a2.5,2.5 0 1,1 0,-5" />
+    <!-- Raspberry Texture -->
+    <path
+        android:fillColor="#AD1457"
+        android:pathData="M11.5,19.5h1v1h-1z M12,21h1v1h-1z M10.5,20.5h1v1h-1z" />
+</vector>

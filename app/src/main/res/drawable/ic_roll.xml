@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Shadow -->
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.1"
+        android:pathData="M12,20c4,0 7,-1 7,-2.5s-3,-2.5 -7,-2.5s-7,1 -7,2.5s3,2.5 7,2.5z" />
+    <!-- Bread Roll Body -->
+    <path
+        android:fillColor="#D2B48C"
+        android:pathData="M4,15c0,-5 4,-8 8,-8s8,3 8,8c0,2.5 -2,4.5 -4,4.5H8C6,19.5 4,17.5 4,15z" />
+    <!-- Golden Crust Top -->
+    <path
+        android:fillColor="#CD853F"
+        android:pathData="M5,14c0,-4 3,-7 7,-7s7,3 7,7c0,1 -1,2 -2,2H7C6,16 5,15 5,14z" />
+    <!-- Texture/Flour dusting -->
+    <path
+        android:fillColor="#F5DEB3"
+        android:pathData="M11,8.5c1,-0.2 2,-0.2 3,0 M8,10c1,-0.3 2,-0.3 3,0 M14,11c1,-0.2 2,-0.2 3,0"
+        android:strokeWidth="0.4"
+        android:strokeColor="#DEB887" />
+    <!-- Score Marks -->
+    <path
+        android:strokeColor="#8B4513"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round"
+        android:pathData="M9,9.5l1.5,2.5 M12,8.5l0,3 M15,9.5l-1.5,2.5" />
+    <!-- Highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.2"
+        android:pathData="M10,8c1,-0.5 2,-0.5 3,0" />
+</vector>
